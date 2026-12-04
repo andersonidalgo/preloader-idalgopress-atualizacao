@@ -1,2 +1,3 @@
-# preloader-idalgopress
-Preloader IdalgoPress: plugin de WordPress que segura a tela só enquanto o banner do topo carrega
+# preloader-idalgopress-atualizacao
+
+Versões do plugin Preloader IdalgoPress. É daqui que o WordPress recebe as atualizações.
